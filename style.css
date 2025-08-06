@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  font-family: sans-serif;
+  background-color: #fbf8f5;
+}
+a {
+  color: inherit;
+}
+.first {
+  width: 100%;
+  height: 11vh;
+}
+nav {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 25px 0px;
+  z-index: 6;
+}
+ul {
+  justify-content: center;
+  display: flex;
+  list-style: none;
+  gap: 29px;
+}
+li h1 {
+  padding-left: 130px;
+  padding-right: 130px;
+  font-size: 39px;
+}
+li i {
+  font-size: 20px;
+}
+/* 222222222*/
+.second {
+  width: 100%;
+  height: 100vh;
+}
+.container {
+  display: flex;
+}
+.right {
+  width: 50%;
+  height: 70vh;
+  margin-left: 300px;  
+  position: relative;
+  top: 200px;
+  left: 200px;
+}
+.right .title {
+  font-weight: 400;
+  font-size: 64px;
+  line-height: 76px;
+  letter-spacing: 0%;
+}
+.right .subtitle {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0%;
+}
+.right .subtitle,
+.title {
+  position: relative;
+  top: -130px;
+  right: 116px;
+}
+
+.right button {
+  width: 154px;
+  height: 60px;
+  position: relative;
+  bottom: 77px;
+  right: 117px;
+  opacity: 1;
+  border-radius: 30px;
+  background-color: #e9672b;
+  font-size: 18px;
+  border: none;
+}
+.left {
+  float: left;
+}
+.left img {
+  width: 510px;
+  height: 500px;
+  position: relative;
+  top: 66px;
+  left: -119px;
+}
+/* 33333333333 */
+.third {
+  width: 100%;
+  height: 50vh;
+}
+.text {
+  padding-bottom: 35px;
+  text-align: center;
+  font-size: 50px;
+  font-weight: 400;
+}
+.cards {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+}
+
+/* card */
+.card {
+    border-radius: 4px;
+  width: 248px;
+  height: 257px;
+  border: 2px solid #e9672b;
+  box-shadow: 8px 8px 0px 0px #cbc6f4;
+}
+.card2 {
+    border-radius: 4px;
+  width: 248px;
+  height: 257px;
+  border: 2px solid #225dca;
+  box-shadow: 8px 8px 0px 0px #e7cb43;
+}
+.card3 {
+    border-radius: 4px;
+  width: 248px;
+  height: 257px;
+  border: 2px solid #242947;
+  box-shadow: 8px 8px 0px 0px #a2d4c5;
+}
+.card4 {
+    border-radius: 4px;
+  width: 248px;
+  height: 257px;
+  border: 2px solid #de4333;
+  box-shadow: 8px 8px 0px 0px #af4920;
+}
+
+img {
+  width: 100%;
+  height: 193px;
+}
+.textt {
+  margin: 20px;
+    text-align: center;}
+    /* 4444444 */
